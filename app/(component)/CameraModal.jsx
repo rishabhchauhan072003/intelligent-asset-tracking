@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 
-export default function CameraModal({title}) {
+export default function CameraModal({title, link}) {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
@@ -42,7 +42,7 @@ export default function CameraModal({title}) {
             </button>
 
             <video
-              src="/iddemo.mp4"
+              src={link}
               autoPlay
               loop
               muted

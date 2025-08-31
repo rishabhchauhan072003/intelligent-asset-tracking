@@ -31,9 +31,9 @@ export default function Home() {
         </div>
       </div>
       <div className="w-full max-w-[1200px] grid grid-cols-3 gap-[1rem] ">
-        <CameraModal title={'Camera 1'}/>
-        <CameraModal title={'Camera 2'}/>
-        <CameraModal title={'Camera 3'}/>
+        <CameraModal title={'Camera 1'} link={'/cam-1.mp4'} />
+        <CameraModal title={'Camera 2'} link={'/cam-2.mp4'} />
+        <CameraModal title={'Camera 3'} link={'/cam-3.mp4'} />
       </div>
       <div className="w-full max-w-[1200px] grid grid-cols-[7fr_5fr] gap-[2rem] ">
         <div className="flex flex-col gap-[2rem]">
